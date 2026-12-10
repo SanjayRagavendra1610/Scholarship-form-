@@ -36,12 +36,16 @@ const TAMIL_NADU_DISTRICTS = new Set([
 
 const BOARDS = new Set(["State Board", "CBSE", "ICSE", "Other"]);
 const COURSES = new Set([
-  "B.Com with CA",
-  "B.Com with CMA",
-  "B.Com with CS",
-  "B.Com with ACCA",
-  "B.A. Political Science with Civil Services Preparation",
-  "B.A. Public Administration with Civil Services Preparation",
+  "B.Com with Chartered Accountancy",
+  "B.Com Accounting and Finance with Chartered Accountancy",
+  "B.Com Professional Accounting with Chartered Accountancy",
+  "B.Com Banking and Finance with Cost and Management Accountancy",
+  "B.Com Finance with ACCA",
+  "B.Com Computer Application with Chartered Accountancy",
+  "B.Com Corporate Secretaryship with Company Secretary",
+  "B.Com Cost Accounting with Cost and Management Accountancy",
+  "B.A. Public Administration with Civil Service Preparation",
+  "B.A. Political Science with Civil Service Preparation",
 ]);
 
 function numberInRange(value, min, max) {
