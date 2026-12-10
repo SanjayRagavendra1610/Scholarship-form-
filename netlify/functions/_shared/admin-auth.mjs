@@ -24,7 +24,8 @@ export function allowedOrigins() {
     "https://rdcollege-civil.netlify.app",
     "https://main--rdcollege-civil.netlify.app",
   ]);
-  for (const value of [process.env.URL, process.env.DEPLOY_PRIME_URL, process.env.DEPLOY_URL]) {
+  const vercelUrl = process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "";
+  for (const value of [process.env.URL, process.env.DEPLOY_PRIME_URL, process.env.DEPLOY_URL, vercelUrl]) {
     try {
       if (value) origins.add(new URL(value).origin);
     } catch {}

@@ -10,7 +10,7 @@
 
 [[redirects]]
   from = "/"
-  to = "/scholarship.html"
+  to = "/scholarship-application.html"
   status = 200
   force = true
 
@@ -31,7 +31,7 @@
 
 [[redirects]]
   from = "/scholarship"
-  to = "/scholarship.html"
+  to = "/scholarship-application.html"
   status = 200
 
 [[headers]]
