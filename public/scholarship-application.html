@@ -46,19 +46,18 @@
       <div class="px-4 pb-2 pt-4 sm:px-7 sm:pt-5">
         <p class="text-[11px] font-bold uppercase tracking-[.13em] text-slate-600">RDCCPS <span aria-hidden="true">·</span> Scholarship application</p>
         <h2 class="display mt-1 text-2xl font-extrabold text-[#10284b] sm:text-3xl">Apply for scholarship</h2>
-        <p class="mt-1 text-sm leading-5 text-slate-600">Enter your details to apply. Required fields are marked <span class="font-bold text-[#761725]">*</span>.</p>
       </div>
 
       <form id="scholarshipForm" class="space-y-3 px-4 pb-4 sm:px-7 sm:pb-5" novalidate>
         <div class="space-y-2 border-y border-slate-200 py-2.5" aria-label="Application progress">
-          <div class="flex items-center justify-between gap-3 text-xs font-semibold text-slate-600"><span id="stepCount">Step 1 of 5</span><span id="stepName" class="text-[#10284b]">Personal details</span></div>
+          <div class="flex items-center justify-between gap-3 text-xs font-semibold text-slate-600"><span id="stepCount">Step 1 of 5</span></div>
           <div id="progressTrack" class="h-1.5 overflow-hidden rounded-full bg-slate-100" role="progressbar" aria-label="Application progress" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1"><div id="progressFill" class="progress-fill h-full rounded-full bg-[#761725]" style="width:20%"></div></div>
         </div>
         <div id="formStatus" class="hidden rounded-lg border px-3 py-2 text-sm font-semibold" role="status" aria-live="polite"></div>
         <div class="hidden" aria-hidden="true"><label for="companyWebsite">Company website</label><input id="companyWebsite" name="companyWebsite" tabindex="-1" autocomplete="off"></div>
 
         <section class="form-step space-y-3" data-step="0" aria-labelledby="personalHeading">
-          <div class="border-b border-slate-200 pb-2"><h3 id="personalHeading" class="display text-lg font-extrabold" tabindex="-1">Personal details</h3><p class="text-xs text-slate-600">Student and guardian contact information</p></div>
+          <div class="border-b border-slate-200 pb-2"><h3 id="personalHeading" class="display text-lg font-extrabold" tabindex="-1">Personal details</h3></div>
           <div class="grid gap-3 sm:grid-cols-2">
             <label class="space-y-1.5 text-sm font-bold sm:col-span-2"><span>Student's full name <b class="text-[#761725]">*</b></span><input class="field" name="studentName" autocomplete="name" maxlength="200" required placeholder="Enter full name"></label>
             <label class="space-y-1.5 text-sm font-bold"><span>Student mobile number <b class="text-[#761725]">*</b></span><input class="field" name="studentMobile" type="tel" autocomplete="tel" maxlength="30" required placeholder="Mobile number"></label>
@@ -69,7 +68,7 @@
         </section>
 
         <section class="form-step space-y-3" data-step="1" aria-labelledby="addressHeading" hidden>
-          <div class="border-b border-slate-200 pb-2"><h3 id="addressHeading" class="display text-lg font-extrabold" tabindex="-1">Residential address</h3><p class="text-xs text-slate-600">Where you currently live</p></div>
+          <div class="border-b border-slate-200 pb-2"><h3 id="addressHeading" class="display text-lg font-extrabold" tabindex="-1">Residential address</h3></div>
           <div class="grid gap-3 sm:grid-cols-2">
             <label class="space-y-1.5 text-sm font-bold sm:col-span-2"><span>Complete residential address <b class="text-[#761725]">*</b></span><textarea class="field" name="residentialAddress" autocomplete="street-address" maxlength="1000" rows="2" required placeholder="House / street, village or town, taluk, PIN code"></textarea></label>
             <label class="space-y-1.5 text-sm font-bold"><span>District <b class="text-[#761725]">*</b></span><select class="field" name="district" required><option value="">Select district</option><option>Ariyalur</option><option>Chengalpattu</option><option>Chennai</option><option>Coimbatore</option><option>Cuddalore</option><option>Dharmapuri</option><option>Dindigul</option><option>Erode</option><option>Kallakurichi</option><option>Kancheepuram</option><option>Kanniyakumari</option><option>Karur</option><option>Krishnagiri</option><option>Madurai</option><option>Mayiladuthurai</option><option>Nagapattinam</option><option>Namakkal</option><option>Perambalur</option><option>Pudukkottai</option><option>Ramanathapuram</option><option>Ranipet</option><option>Salem</option><option>Sivaganga</option><option>Tenkasi</option><option>Thanjavur</option><option>Theni</option><option>The Nilgiris</option><option>Thoothukudi</option><option>Tiruchirappalli</option><option>Tirunelveli</option><option>Tirupathur</option><option>Tiruppur</option><option>Tiruvallur</option><option>Tiruvannamalai</option><option>Tiruvarur</option><option>Vellore</option><option>Viluppuram</option><option>Virudhunagar</option></select></label>
@@ -77,7 +76,7 @@
         </section>
 
         <section class="form-step space-y-3" data-step="2" aria-labelledby="class10Heading" hidden>
-          <div class="border-b border-slate-200 pb-2"><h3 id="class10Heading" class="display text-lg font-extrabold" tabindex="-1">Class 10 results</h3><p class="text-xs text-slate-600">Enter your Class 10 marks and board</p></div>
+          <div class="border-b border-slate-200 pb-2"><h3 id="class10Heading" class="display text-lg font-extrabold" tabindex="-1">Class 10 results</h3></div>
           <div class="grid gap-3 sm:grid-cols-2">
             <label class="space-y-1.5 text-sm font-bold"><span>Year of passing <b class="text-[#761725]">*</b></span><input class="field" name="class10Year" type="number" inputmode="numeric" min="2000" max="2100" step="1" required placeholder="For example, 2025"></label>
             <div class="space-y-1.5 text-sm font-bold"><label for="class10Board">Board of education <b class="text-[#761725]">*</b></label><select class="field" id="class10Board" name="class10Board" required><option value="">Select board</option><option>State Board</option><option>CBSE</option><option>ICSE</option><option>Other</option></select><label class="other-board mt-2 hidden" for="class10BoardOther"><span class="sr-only">Specify Class 10 board</span><input class="field" id="class10BoardOther" name="class10BoardOther" maxlength="100" placeholder="Enter board name"></label></div>
@@ -87,7 +86,7 @@
           </section>
 
         <section class="form-step space-y-3" data-step="3" aria-labelledby="class12Heading" hidden>
-          <div class="border-b border-slate-200 pb-2"><h3 id="class12Heading" class="display text-lg font-extrabold" tabindex="-1">Class 12 results</h3><p class="text-xs text-slate-600">Enter your Class 12 marks and current school</p></div>
+          <div class="border-b border-slate-200 pb-2"><h3 id="class12Heading" class="display text-lg font-extrabold" tabindex="-1">Class 12 results</h3></div>
           <div class="grid gap-3 sm:grid-cols-2">
             <label class="space-y-1.5 text-sm font-bold"><span>Year of passing <b class="text-[#761725]">*</b></span><input class="field" name="class12Year" type="number" inputmode="numeric" min="2000" max="2100" step="1" required placeholder="Expected year if studying"></label>
             <div class="space-y-1.5 text-sm font-bold"><label for="class12Board">Board of education <b class="text-[#761725]">*</b></label><select class="field" id="class12Board" name="class12Board" required><option value="">Select board</option><option>State Board</option><option>CBSE</option><option>ICSE</option><option>Other</option></select><label class="other-board mt-2 hidden" for="class12BoardOther"><span class="sr-only">Specify Class 12 board</span><input class="field" id="class12BoardOther" name="class12BoardOther" maxlength="100" placeholder="Enter board name"></label></div>
@@ -98,7 +97,7 @@
         </section>
 
         <section class="form-step space-y-3" data-step="4" aria-labelledby="courseHeading" hidden>
-          <div class="border-b border-slate-200 pb-2"><h3 id="courseHeading" class="display text-lg font-extrabold" tabindex="-1">Course &amp; declaration</h3><p class="text-xs text-slate-600">Choose your course and confirm the declaration</p></div>
+          <div class="border-b border-slate-200 pb-2"><h3 id="courseHeading" class="display text-lg font-extrabold" tabindex="-1">Course &amp; declaration</h3></div>
           <label class="block space-y-1.5 text-sm font-bold"><span>Which course would you like to pursue at RDCCPS? <b class="text-[#761725]">*</b></span><select class="field" name="preferredCourse" required><option value="">Select a course</option><optgroup label="B.Com with Professional Qualifications"><option>B.Com with CA</option><option>B.Com with CMA</option><option>B.Com with CS</option><option>B.Com with ACCA</option></optgroup><optgroup label="B.A. with Civil Services Preparation"><option>B.A. Political Science with Civil Services Preparation</option><option>B.A. Public Administration with Civil Services Preparation</option></optgroup></select></label>
           <div class="rounded-lg border border-slate-200 bg-[#fbfaf6] p-3 text-xs leading-5 text-slate-700">
             <ul class="list-disc space-y-1 pl-4">
@@ -138,7 +137,6 @@
     const submitButton = document.getElementById('submitButton');
     const stepPanels = [...form.querySelectorAll('.form-step')];
     const stepCount = document.getElementById('stepCount');
-    const stepName = document.getElementById('stepName');
     const progressTrack = document.getElementById('progressTrack');
     const progressFill = document.getElementById('progressFill');
     const previousButton = document.getElementById('previousButton');
@@ -157,7 +155,6 @@
         panel.setAttribute('aria-hidden', String(index !== currentStep));
       });
       stepCount.textContent = `Step ${currentStep + 1} of ${stepPanels.length}`;
-      stepName.textContent = stepPanels[currentStep].querySelector('h3')?.textContent || '';
       progressTrack.setAttribute('aria-valuenow', String(currentStep + 1));
       progressFill.style.width = `${((currentStep + 1) / stepPanels.length) * 100}%`;
       previousButton.classList.toggle('hidden', currentStep === 0);
